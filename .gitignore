@@ -1,20 +1,28 @@
-# Node modules
-/node_modules
+# dependencies
+node_modules/
+.pnpm-debug.log
+yarn.lock
+package-lock.json
 
-# Compilation output
-/dist
+# builds & artifacts
+dist/
+build/
+out/
+.cache/
+.next/
+coverage/
 
-# pnpm deploy output
-/bundle
+# Hardhat/Foundry
+artifacts/
+cache/
+typechain-types/
 
-# Hardhat Build Artifacts
-/artifacts
+# environment & secrets
+.env
+.env.*
+!.env.example
 
-# Hardhat compilation (v2) support directory
-/cache
-
-# Typechain output
-/types
-
-# Hardhat coverage reports
-/coverage
+# system files
+.DS_Store
+Thumbs.db
+*.log
